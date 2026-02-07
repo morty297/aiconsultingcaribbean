@@ -1,0 +1,31 @@
+# Environment variables (contains secrets)
+.env
+.env.local
+.env.*.local
+
+# Never commit API keys
+*.key
+*.pem
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# LiteLLM
+litellm_config.yaml
